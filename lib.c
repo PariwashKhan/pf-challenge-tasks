@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <math.h>
+#include <ctype.h>
+#include <limits.h>
+
+int main(void)
+{
+    printf("strlen(\"Programming\") = %zu\n", strlen("Programming"));
+    printf("sqrt(2.0) = %f\n", sqrt(2.0));
+    printf("pow(2.0, 10.0) = %.0f\n", pow(2.0, 10.0));
+    printf("abs(-42) = %d\n", abs(-42));
+    printf("toupper('q') = %c\n", toupper('q'));
+    printf("isdigit('7') = %d\n", isdigit('7') != 0);
+    printf("INT_MAX = %d\n", INT_MAX);
+    return 0;
+}
